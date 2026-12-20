@@ -26,3 +26,4 @@
 
 ---
 - MASS: Motion-Aware Spatial–temporal Grounding for Physics Reasoning and  Comprehension in Vision-Language Models paper 2026 CVPR
+- OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics (on programmatic verification) : https://huggingface.co/papers/2612.18501
